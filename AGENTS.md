@@ -1,0 +1,3 @@
+# Working on Ridgefolk
+
+Read PROJECT_STATE.md, DECISIONS.md and TEST_REPORT.md before making changes. Use a feature branch. Keep server-only database and auth imports out of client components. Use typed validated input, tagged SQL values and explicit projections. Authorize before every protected read and write. Price in integer paise. Lock variants in stable order and write stock events in the same transaction. Keep fixtures outside deployment and never target another project's database. Do not expose admin or enable real payments. Use only isolated synthetic test data. Run typecheck, tests, build and browser checks, inspect screenshots and update the reports and changelog before merging. Never commit generated databases, secrets or dependency trees.
